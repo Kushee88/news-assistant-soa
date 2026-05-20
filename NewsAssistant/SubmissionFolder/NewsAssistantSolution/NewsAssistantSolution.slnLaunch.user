@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "NewsAssistantWebDownloadingService\\NewsAssistantWebDownloadingService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\NewsAssistantNewsFocusService\\NewsAssistantNewsFocusService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\NewsAssistantElectiveService\\NewsAssistantElectiveService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\NewsAssistantTryIt\\NewsAssistantTryIt.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
